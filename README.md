@@ -50,3 +50,7 @@ tectonic artigo_01_collapse.tex
 ```
 
 Os rascunhos usam `\bibliography{refs}` e `\bibliographystyle{IEEEtran}`. Cada compilação gera o PDF com a referência resolvida, mas as seções `[PENDING]` continuam visíveis no PDF por design.
+
+## Propriedade intelectual
+
+Este projeto é propriedade intelectual da **Mangaba AI** ([mangaba.ia.br](https://mangaba.ia.br)). A Mangaba AI está em constituição: até a abertura do CNPJ, a titularidade está registrada em nome do fundador, Dheiver Santos, e será cedida integralmente à empresa. O código deste repositório tem todos os direitos reservados; os preprints seguem a licença indicada em cada registro do Zenodo. Para uso comercial ou licenciamento, fale com a Mangaba AI.
